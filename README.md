@@ -5,6 +5,9 @@
 ![](https://komarev.com/ghpvc/?username=sanchoppanza&color=grey)
 
 hi my name is sylvia
+Hello! If you are a proshipper who likes diapers and ageplaying, my friend 
+@deviousduoz
+ is looking for some new friends to make. (: Thank you!
 
 <details>
   <summary>titles</summary>

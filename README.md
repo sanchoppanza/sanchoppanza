@@ -8,12 +8,20 @@ Hello! If you are a proshipper who likes diapers and ageplaying, my friend
 @deviousduoz
  is looking for some new friends to make. (: Thank you! ~/j~
 
+ 
 <details>
-  <summary>titles</summary>
-  [walk of fame](https://github.com/pt-walk-of-fame) [piddlesjet](https://github.com/piddlesjet)
-  [every-pony](https://github.com/every-pony)
-  [pony-town-nominations](https://github.com/pony-town-nominations)
-  [ponytowns-rewards](https://github.com/ponytowns-rewards)
+  <summary>✘ ˑ⠀⠀ ㅤ ㅤ ㅤㅤ ㅤㅤㅤ</summary>
+</td></tr>
+</table>
+<p align="center">
+  thank you all for the titles ^~^ fictkin doubles will be skinned alive and sent to an already heated brazen bull
+<p align="center">
+  
+ ⠀⠀ [pt everypony](https://github.com/pt-everypony) ⠀⠀ [knox event](https://github.com/Knox-Event) ⠀⠀ ⠀⠀ [pt nominations](https://github.com/ponytowns-rewards) [pt walk of fame](https://github.com/pt-walk-of-fame) ⠀⠀  [pt piddles.jet](https://github.com/piddlesjet) [pt nominations](https://github.com/pony-town-nominations) ⠀⠀ 
+
+
+</td></tr>
+</table>
 
 </details>
 

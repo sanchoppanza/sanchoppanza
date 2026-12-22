@@ -14,7 +14,7 @@ Hello! If you are a proshipper who likes diapers and ageplaying, my friend
 </td></tr>
 </table>
 <p align="center">
-  thank you all for the titles ^~^ fictkin doubles will be skinned alive and sent to an already heated brazen bull
+more titles coming soon *^_^*
 <p align="center">
   
  ⠀⠀ [pt everypony](https://github.com/pt-everypony) ⠀⠀ [knox event](https://github.com/Knox-Event) ⠀⠀ ⠀⠀ [pt nominations](https://github.com/ponytowns-rewards) [pt walk of fame](https://github.com/pt-walk-of-fame) ⠀⠀  [pt piddles.jet](https://github.com/piddlesjet) [pt nominations](https://github.com/pony-town-nominations) ⠀⠀ 

@@ -17,7 +17,7 @@ Hello! If you are a proshipper who likes diapers and ageplaying, my friend
 more titles coming soon *^_^*
 <p align="center">
   
- ⠀⠀ [pt everypony](https://github.com/pt-everypony) ⠀⠀ [knox event](https://github.com/Knox-Event) ⠀⠀ ⠀⠀ [pt nominations](https://github.com/ponytowns-rewards) [pt walk of fame](https://github.com/pt-walk-of-fame) ⠀⠀  [pt piddles.jet](https://github.com/piddlesjet) [pt nominations](https://github.com/pony-town-nominations) ⠀⠀ 
+ ⠀⠀ [pt everypony](https://github.com/pt-everypony) ⠀⠀ [knox event](https://github.com/Knox-Event) ⠀⠀ ⠀⠀ [pt awards](https://github.com/ponytowns-rewards)  ⠀⠀ ⠀⠀  [pt walk of fame](https://github.com/pt-walk-of-fame) ⠀⠀  [pt piddles.jet](https://github.com/piddlesjet)  ⠀⠀ ⠀⠀ [pt nominations](https://github.com/pony-town-nominations) ⠀⠀ 
 
 
 </td></tr>

@@ -1,16 +1,18 @@
-<p align="center">
-  <img src="assets/IMG_5305.png" width="669" height="102" alt="hello">
-</p>
+<div align="center">
 
+<div align="center">
+  
 ![](https://komarev.com/ghpvc/?username=sanchoppanza&color=grey)
+  
+<div align="center">
 
-Hello! If you are a proshipper who likes diapers and ageplaying, my friend 
-@deviousduoz
- is looking for some new friends to make. (: Thank you! 
- 
-if you couldnt tell im a sancho fictionkin, all ill say Is that i will hide/block you if i am uncomfortable with you
+  <p align="center"> 
 
- 
+
+ <img width="500" height="320" "src="placeholder" />
+
+<p align="center"> 
+
 <details>
   <summary>✘ ˑ⠀⠀ ㅤ ㅤ ㅤㅤ ㅤㅤㅤ</summary>
 </td></tr>
@@ -26,9 +28,3 @@ more titles coming soon *^_^*
 </table>
 
 </details>
-
-![](assets/IMG_5696.gif) ![](assets/IMG_5272.gif) ![](assets/IMG_5548.gif) ![](assets/IMG_5274.gif) ![](assets/IMG_5275.gif) ![girl](assets/IMG_5277.gif) ![](assets/IMG_5278.gif) ![](assets/IMG_5279.gif) ![](assets/IMG_5280.gif) ![](assets/IMG_5284.gif) ![](assets/IMG_5283.gif) ![](assets/IMG_5285.gif) ![](assets/IMG_5286.gif) ![](assets/IMG_5306.gif) ![](assets/IMG_5307.gif) ![](assets/IMG_5308.gif) ![](assets/IMG_5309.gif) ![](assets/IMG_5310.gif)
-
-<p align="center">
-  <img src="assets/IMG_4952.jpeg" alt="hello">
-</p>

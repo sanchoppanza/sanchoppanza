@@ -6,7 +6,9 @@
 
 Hello! If you are a proshipper who likes diapers and ageplaying, my friend 
 @deviousduoz
- is looking for some new friends to make. (: Thank you! ~/j~
+ is looking for some new friends to make. (: Thank you! 
+ 
+if you couldnt tell im a sancho fictionkin, all ill say Is that i will hide/block you if i am uncomfortable with you
 
  
 <details>

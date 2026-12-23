@@ -2,14 +2,14 @@
 
 <div align="center">
   
-![](https://komarev.com/ghpvc/?username=sanchoppanza&color=grey)
+![](https://komarev.com/ghpvc/?username=sanchoppanza&color=blue)
   
 <div align="center">
 
   <p align="center"> 
 
 
- <img width="500" height="320" "src="placeholder" />
+ <img width="500" height="320" src="assets/IMG_6672.jpeg"/>
 
 <p align="center"> 
 
@@ -28,3 +28,5 @@ more titles coming soon *^_^*
 </table>
 
 </details>
+
+  ##### ‎‎[fluff](https://fluffle.cc/lasangredesancho) ‎ ‎‎  ‎‎ ‎‎ [新book](https://bloodhail.atabook.org/) ‎ ‎‎  ‎‎ ‎‎ [strawpage](https://hhaveanicelife.straw.page)
